@@ -4,14 +4,14 @@ class Solution {
         int maxi = Integer.MIN_VALUE;
         int n = nums.length;
         for(int i = 0; i < n; i++){
-            sum = sum + nums[i];
-            if(sum > maxi){
-                maxi = sum;
-            }
-            if(sum < 0){
-                sum = 0;
-            }           
+        sum = sum + nums[i];
+        if(sum > maxi){
+            maxi = sum;
         }
-      return maxi;
+        if(sum < 0){
+            sum = 0;
+        }
+        }
+        return maxi;
     }
 }
